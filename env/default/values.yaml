@@ -12,7 +12,7 @@ features:
     enabled: true
 
 cloudserver:
-  image: ghcr.io/scality/cloudserver:9.6.3
+  image: ghcr.io/scality/cloudserver:9.6.5
 
 vault:
   image: ghcr.io/scality/vault:7.93.0
