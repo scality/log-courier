@@ -47,7 +47,7 @@ jobs:
           fi
 
       - name: Run GolangCI linter
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.11.4
 
